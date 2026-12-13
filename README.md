@@ -12,8 +12,8 @@ I help biotechnology, precision fermentation, and alternative protein organizati
 
 1. **Bioprocess Scale-Up & Global CDMO Tech Transfer** — Upstream fermentation and downstream purification (membranes, chromatography) from 250 mL benchtop through pilot plant to 45kL+ commercial manufacturing.
 2. **TEA, LCA & FEL1 Facility Design** — Techno-Economic Analysis, Life Cycle Assessment, and FEL1 engineering packages backed by $0.2M–$25M CapEx execution.
-3. **IP Portfolio & FTO Strategy** — Patentability assessment, prior-art mapping, and commercialization alignment informed by 90+ issued U.S. and international patents. *(Strategic advisory only; not formal legal representation.)*
-4. **AI-Driven Bioprocessing & Digital Workflows** — Multi-agent LLM & RAG pipelines for FTO/patent screening, fermentation/DSP process deviation troubleshooting, and supply chain / TEA risk modeling.
+3. **IP Portfolio & FTO Strategy** — Patentability assessment, prior-art mapping, and commercialization alignment informed by 90+ issued U.S. and international patents. Multi-agent LLM & RAG pipelines for FTO/patent screening *(Strategic advisory only; not formal legal representation.)*
+4. **AI-Driven Bioprocessing & Digital Workflows** — fermentation/DSP process deviation troubleshooting, and supply chain / TEA risk modeling.
 
 ## Leadership
 
