@@ -5,7 +5,7 @@
 I help biotechnology, precision fermentation, and alternative protein organizations de-risk commercial scale-up, execute global CDMO tech transfers, and deploy AI-driven scientific workflows.
 
 - **Website:** [aaabioconsulting.com](https://aaabioconsulting.com)
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com/aniket-vijay-kale)
+- **LinkedIn:** [https://linkedin.com](www.linkedin.com/in/aniket-vijay-kale)
 - **Email:** founder@aaabioconsulting.com · **Phone:** (925) 307-6640
 
 ## Core Consulting Pillars
