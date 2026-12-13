@@ -15,6 +15,14 @@ I help biotechnology, precision fermentation, and alternative protein organizati
 3. **IP Portfolio & FTO Strategy** — Patentability assessment, prior-art mapping, and commercialization alignment informed by 90+ issued U.S. and international patents. Multi-agent LLM & RAG pipelines for FTO/patent screening *(Strategic advisory only; not formal legal representation.)*
 4. **AI-Driven Bioprocessing & Digital Workflows** — fermentation/DSP process deviation troubleshooting, and supply chain / TEA risk modeling.
 
+## Sample Projects
+
+Working Python, LLM, and multi-agent RAG builds:
+
+- [FTO & IP Landscape Screening →](https://github.com) — Multi-agent LLM & RAG synthesis of patent claims and prior art.
+- [Process Deviation Copilot →](https://github.com) — Fermentation and DSP root-cause troubleshooting and CAPA drafting.
+- [Supply Chain & TEA Risk Modeling →](https://github.com) — Raw material bottleneck and unit-cost sensitivity analysis.
+
 ## Leadership
 
 Chemical Engineer with Ph.D. (University of Illinois at Urbana-Champaign) and M.S. in Artificial Intelligence (University of Colorado Boulder, 2026) with 17+ years scaling novel fermentation and protein purification platforms. Previously Director of Process Technology & Head of Bioprocess Development at The EVERY Company, Pilot Plant Manager at Eat Just, Senior Process Development Engineer at Impossible Foods and Heliae, and Research Assistant Professor at Arizona State University. Ranked in top 10 biofuel inventors for 2012. Author of 90+ issued global patents (3,400+ citations; h-index: 37).
