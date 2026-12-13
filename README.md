@@ -1,16 +1,20 @@
-## Hi there 👋
+# Aniket Kale, Ph.D. — AAA Bio LLC
 
-<!--
-**aaabiollc/aaabiollc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**San Antonio / Austin, TX** · Bioprocess Scale-Up (250 mL to 45,000 L+), Global CDMO Tech Transfer, TEA/LCA, IP Strategy & AI/RAG Workflows
 
-Here are some ideas to get you started:
+I help biotechnology, precision fermentation, and alternative protein organizations de-risk commercial scale-up, execute global CDMO tech transfers, and deploy AI-driven scientific workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Website:** [aaabioconsulting.com](https://aaabioconsulting.com)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com/aniket-vijay-kale)
+- **Email:** founder@aaabioconsulting.com · **Phone:** (925) 307-6640
+
+## Core Consulting Pillars
+
+1. **Bioprocess Scale-Up & Global CDMO Tech Transfer** — Upstream fermentation and downstream purification (membranes, chromatography) from 250 mL benchtop through pilot plant to 45kL+ commercial manufacturing.
+2. **TEA, LCA & FEL1 Facility Design** — Techno-Economic Analysis, Life Cycle Assessment, and FEL1 engineering packages backed by $0.2M–$25M CapEx execution.
+3. **IP Portfolio & FTO Strategy** — Patentability assessment, prior-art mapping, and commercialization alignment informed by 90+ issued U.S. and international patents. *(Strategic advisory only; not formal legal representation.)*
+4. **AI-Driven Bioprocessing & Digital Workflows** — Multi-agent LLM & RAG pipelines for FTO/patent screening, fermentation/DSP process deviation troubleshooting, and supply chain / TEA risk modeling.
+
+## Leadership
+
+Chemical Engineer with Ph.D. (University of Illinois at Urbana-Champaign) and M.S. in Artificial Intelligence (University of Colorado Boulder, 2026) with 17+ years scaling novel fermentation and protein purification platforms. Previously Director of Process Technology & Head of Bioprocess Development at The EVERY Company, Pilot Plant Manager at Eat Just, Senior Process Development Engineer at Impossible Foods and Heliae, and Research Assistant Professor at Arizona State University. Ranked in top 10 biofuel inventors for 2012. Author of 90+ issued global patents (3,400+ citations; h-index: 37).
