@@ -23,7 +23,7 @@ I help biotechnology, precision fermentation, and alternative protein organizati
 
 Working Python, LLM, and multi-agent RAG builds:
 
-- [FTO & IP Landscape Screening →](https://github.com) — Multi-agent LLM & RAG synthesis of patent claims and prior art.
+- [FTO & IP Landscape Screening →](https://github.com/aaabiollc/bioprocess-patent-rag) — Multi-agent LLM & RAG synthesis of patent claims and prior art.
 - [Process Deviation Copilot →](https://github.com) — Fermentation and DSP root-cause troubleshooting and CAPA drafting.
 - [Supply Chain & TEA Risk Modeling →](https://github.com) — Raw material bottleneck and unit-cost sensitivity analysis.
 
